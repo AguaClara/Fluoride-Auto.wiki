@@ -2,3 +2,5 @@ The Fluoride team seeks to develop a sustainable, inexpensive fluoride removal s
 
 The team is testing the feasibility of using a single stage reactor system rather than a 2 stage system for cases where the fluoride contamination levels are not excessive. They are currently designing a gravity powered pilot scale reactor that can be used for testing performance in the field.
 
+
+[Spring 2018 Symposium](https://docs.google.com/presentation/d/1gzC25zcd-eUTTrmerA-OcLBdWd--tOl6X8JpqGEy7_o/edit#slide=id.p3)
