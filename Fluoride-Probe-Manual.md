@@ -1,0 +1,1 @@
+Link to the Fluoride Probe Manual can he found [here](https://docs.google.com/document/d/14f5yIVK6gOnLEzxrSxCZxAsCwTDCm7V9l-1NMgZLtB0/edit?usp=sharing).
