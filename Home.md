@@ -4,3 +4,15 @@ The team is testing the feasibility of using a single stage reactor system rathe
 
 
 [Spring 2018 Symposium](https://docs.google.com/presentation/d/1gzC25zcd-eUTTrmerA-OcLBdWd--tOl6X8JpqGEy7_o/edit#slide=id.p3)
+
+## Team Members
+### Spring 2018
+- Philip Akpan (pa328@cornell.edu)
+- Tigran Mehrabyan (tm545@cornell.edu)
+- Desiree Sausele (djs469@cornell.edu)
+- Victoria Zhang (vxz3@cornell.edu) - Subteam Lead
+
+### Summer 2018 
+- Cheer Tsang (ct542@cornell.edu)
+- Ching Pang (cp546@cornell.edu)
+- Kevin Sarmiento (ks2255@cornell.edu)
