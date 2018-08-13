@@ -16,21 +16,21 @@
 Figure 1: Probe purchased from Daigger Scientific Inc.
 
 ## Storing the Probe
-For short term storage (overnight/weekend storage):
-Fill probe cap with 50% TISAB solution and 50% distilled water.
-For long term storage:
-Rinse the electrode with DI water and store dry.
-Replace the cap to protect the sensing element.
-Always try to keep it in the box, preferable in a upright position so the solution won't leak.
-NOTE that no electrode should be left soaking in DI water for more than a few minutes at a time.
+- For **short term storage** (overnight/weekend storage):
+  - Fill probe cap with 50% TISAB solution and 50% distilled water.
+- For **long term storage**:
+  - Rinse the electrode with DI water and store dry.
+  - Replace the cap to protect the sensing element.
+- Always try to keep the probe in the box, preferably in a upright position so the solution does not leak.
+- **NOTE** that no electrode should be left soaking in DI water for more than a few minutes at a time.
 
 ### Buffer Solution
-A total ionic strength adjustment buffer (TISAB) must be used with each sample to adjust for the error caused by hydroxide ion interference and pH differences.
-Use a solution consisting of 50% TISAB and 50% sample containing fluoride to test samples with the fluoride probe.
-To conserve TISAB, use 5 mL TISAB with 5 mL of sample in a 20 mL sampling container.
-Compatible TISAB solutions:
-Included with Daigger Scientific fluoride probe: ISA AJ0FL1-500
-Spectrum Scientific: [SPCM-T-210-4LTPL](https://www.netascientific.com/spcm-t-210-4ltpl) (Cheaper)
+- A **total ionic strength adjustment buffer (TISAB)** must be used with each sample to adjust for the error caused by hydroxide ion interference and pH differences.
+- Use a solution consisting of **50% TISAB and 50% sample containing fluoride** to test samples with the fluoride probe.
+  - To conserve TISAB, use 5 mL TISAB with 5 mL of sample in a 20 mL sampling container.
+- Compatible TISAB solutions:
+  - Included with Daigger Scientific fluoride probe: ISA AJ0FL1-500
+  - Spectrum Scientific: [SPCM-T-210-4LTPL](https://www.netascientific.com/spcm-t-210-4ltpl) (Cheaper)
 
 ## Proper Probe Usage
 Rinse the fluoride probe every time it is used to measure a sample in order to avoid contaminating samples. Dry probe with Kimwipes but NEVER touch the tip with fingers or rub it with kimwipes. Only blot dry the tip with the kimwipes softly.
@@ -57,8 +57,7 @@ If the slope is not within range follow the procedures in the troubleshooting se
 ### Creating Standards
 The Fluoride probe does not directly measure fluoride but instead takes a voltage reading which then is interpreted as a fluoride concentration. This is done by creating a standard curve of known fluoride concentrations and their associated voltages. The set of standards that the summer 2018 team used are as follows.
 
-| Standard Concentration
-(mg/L)| Amount of 100 mg/L fluoride used (uL) | Amount of tap water used | Amount of TISAB used |
+| Standard Concentration (mg/L)| Amount of 100 mg/L fluoride used (uL) | Amount of tap water used | Amount of TISAB used |
 | ----- | ----- | -------------------- | ----- |
 | ----- | ----- | -------------------- | ----- |
 | 20    | 5000  | 20 mL (20,000 uL)    | 25 mL |
