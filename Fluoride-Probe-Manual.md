@@ -60,7 +60,7 @@ Figure 1: Probe purchased from Daigger Scientific Inc.
 The fluoride probe does not directly measure fluoride but instead takes a voltage reading which then is interpreted as a fluoride concentration. This is done by creating a standard curve of known fluoride concentrations and their associated voltages. The set of standards that the summer 2018 team used are as follows:
 
 | Standard Concentration (mg/L)| Amount of 100 mg/L fluoride used (uL) | Amount of tap water used | Amount of TISAB used |
-| ----- | ----- | --------------------------- | ----- |
+| ----- | ----- | ------------------------------------------------- | ----- |
 | 20    | 5000  | 20 mL (20,000 uL)    | 25 mL |
 | 15    | 3750  | 21.25 mL (21,250 uL) | 25 mL |
 | 10    | 2500  | 22.5 mL (22,500 uL)  | 25 mL |
