@@ -13,3 +13,7 @@ The team is testing the feasibility of using a single stage reactor system rathe
 - Cheer Tsang (ct542@cornell.edu)
 - Ching Pang (cp546@cornell.edu)
 - Kevin Sarmiento (ks2255@cornell.edu)
+### Fall 2018
+- Tigran Mehrabyan (tm545@cornell.edu)
+- Janak Shah (jhs373@cornell.edu)
+- Samba Sowe (sas587@cornell.edu)
